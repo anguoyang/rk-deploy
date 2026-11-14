@@ -106,8 +106,7 @@ Design rules that will not change:
 
 ## Related
 
-Part of a small family of open Rockchip edge tools by
-[Site AI Gateway](https://site-ai-gateway.com):
+Part of a small family of open Rockchip edge tools:
 [rk-edge-doctor](https://github.com/anguoyang/rk-edge-doctor) (board /
 model / RTSP diagnostics) ·
 [rk-bench](https://github.com/anguoyang/rk-bench) (measured RKNN model
