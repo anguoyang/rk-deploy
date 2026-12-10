@@ -97,6 +97,10 @@ Design rules that will not change:
 - **The board stays dumb.** All parsing happens on the controller; the
   board runs POSIX shell lifecycle scripts and stock systemd.
 
+## Evaluation requests
+
+Need help shipping an RKNN app to your own fleet of boards, or a deployment reviewed before it goes out? Evaluation requests: https://forwarddeployedge.com/solutions/evaluation/ (handled by MicroMotion Labs, https://github.com/micromotion-labs)
+
 ## Roadmap
 
 - **v0.1** (week of Nov 9, 2026): `pack` / `deploy` / `rollback` /
