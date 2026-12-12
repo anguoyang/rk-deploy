@@ -99,7 +99,7 @@ Design rules that will not change:
 
 ## Evaluation requests
 
-Need help shipping an RKNN app to your own fleet of boards, or a deployment reviewed before it goes out? Evaluation requests: https://forwarddeployedge.com/solutions/evaluation/ (handled by MicroMotion Labs, https://github.com/micromotion-labs)
+Need help shipping an RKNN app to your own fleet of boards, or a deployment reviewed before it goes out? Evaluation requests: https://forwarddeployedge.com/packs/services/#section-2 (handled by MicroMotion Labs, https://github.com/micromotion-labs)
 
 ## Roadmap
 
